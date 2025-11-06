@@ -10,7 +10,7 @@ import javax.swing.JLabel;
 import javax.swing.SwingUtilities;
 /**
  *
- * @author KEVIN
+ * @author Dzikri
  */
 public class Tugas1 {
     public static void main(String[] args) {

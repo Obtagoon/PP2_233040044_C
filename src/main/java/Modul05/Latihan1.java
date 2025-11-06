@@ -6,7 +6,7 @@ package Modul05;
 import javax.swing.*;
 /**
  *
- * @author hazel
+ * @author dzikri
  */
 public class Latihan1 {
   public static void main(String[] args) {
